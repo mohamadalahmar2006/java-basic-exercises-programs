@@ -1,0 +1,81 @@
+import java.util.Scanner;
+
+public class Main{
+    
+    
+    
+    
+        
+      
+        
+        
+    
+    
+    
+    public static String switchfun(String text)
+{
+    boolean isALetter = false;
+    StringBuilder sb =new StringBuilder(text);
+    
+    for(int i=0;i<text.length();i++){ 
+        char ch=sb.charAt(i);
+        if(ch==' '){isALetter =false;}
+        else{
+            if(isALetter==false){
+               
+             {sb.setCharAt(i,Character.toUpperCase(ch));}
+                
+                
+                
+                
+            }
+           isALetter=true;}
+
+    }
+   
+  
+     return sb.toString().replace('!','?');
+}
+
+
+
+    public static void countCSletters(String text){
+        
+        
+        int Ccounter=0;
+        int Scounter=0;
+       
+        for(int i=0;i<text.length();i++){
+ char ch =text.charAt(i);
+ 
+            if((ch>='A'&&ch<='Z')){ Ccounter++;}
+
+            if((ch>='a'&&ch<='z')){ Scounter++;}
+
+        }
+
+        System.out.println("capital letters :"+Ccounter+"\nsmall letters :"+Scounter);
+
+    }
+
+
+
+ public static void main(String [] args ){
+     
+     
+     
+Scanner input= new Scanner (System.in);
+     System.out.println("enter the text here : \n");
+     String text =input.nextLine();
+     countCSletters(text);
+System.out.println(text+"\n the new text is : "+ switchfun(text));
+System.out.println("the text length is : "+ text.length());
+input.close();
+
+
+
+ }   
+
+
+
+}
