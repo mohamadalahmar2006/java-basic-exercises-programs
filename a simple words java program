@@ -1,6 +1,12 @@
+
+
+
+
 import java.util.Scanner;
 
 public class Main{
+    
+    static int wordcount =0;
     
     
     
@@ -13,7 +19,7 @@ public class Main{
     
     
     public static String switchfun(String text)
-{
+{wordcount=0;
     boolean isALetter = false;
     StringBuilder sb =new StringBuilder(text);
     
@@ -23,7 +29,10 @@ public class Main{
         else{
             if(isALetter==false){
                
-             {sb.setCharAt(i,Character.toUpperCase(ch));}
+             {sb.setCharAt(i,Character.toUpperCase(ch));
+                 wordcount++;
+                 
+             }
                 
                 
                 
@@ -70,6 +79,7 @@ Scanner input= new Scanner (System.in);
      countCSletters(text);
 System.out.println(text+"\n the new text is : "+ switchfun(text));
 System.out.println("the text length is : "+ text.length());
+System.out.println("words number is :"+wordcount);
 input.close();
 
 
@@ -79,3 +89,4 @@ input.close();
 
 
 }
+
